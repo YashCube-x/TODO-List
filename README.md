@@ -33,7 +33,9 @@ A full-stack Todo list app built with React (Vite) frontend and Express + MongoD
 `ash
 cd backend
 npm install
+
 # create .env with MONGODB_URI and PORT
+
 npm run dev
 `
 
@@ -69,8 +71,7 @@ npm run dev
 
 - ackend/
   - server.js (Express setup)
-  - 
-outes/taskRoutes.js
+  - outes/taskRoutes.js
   - controllers/taskController.js
   - Model/Task.js
 - client/
@@ -86,12 +87,12 @@ outes/taskRoutes.js
 
 ## 💡 Improvements
 
-- Add  due date, priority, drag-drop reorder
+- Add due date, priority, drag-drop reorder
 - Add user login/signup
 - Add API error handling to display notifications
 
 ## 🖼️ App Screenshot
 
-![Todo App Screenshot](client/src/assets/hero.png)
+![Todo App Screenshot](client/src/assets/UI.png)
 
-> If the image does not display, be sure the file exists at `client/src/assets/hero.png` and commit it to GitHub (done above).
+> If the image does not display, be sure the file exists at `client/src/assets/UI.png` and commit it to GitHub (done above).
