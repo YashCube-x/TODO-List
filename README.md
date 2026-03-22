@@ -69,7 +69,8 @@ npm run dev
 
 - ackend/
   - server.js (Express setup)
-  - outes/taskRoutes.js
+  - 
+outes/taskRoutes.js
   - controllers/taskController.js
   - Model/Task.js
 - client/
@@ -88,3 +89,9 @@ npm run dev
 - Add  due date, priority, drag-drop reorder
 - Add user login/signup
 - Add API error handling to display notifications
+
+## 🖼️ App Screenshot
+
+![Todo App Screenshot](client/src/assets/hero.png)
+
+> If the image does not display, be sure the file exists at `client/src/assets/hero.png` and commit it to GitHub (done above).
